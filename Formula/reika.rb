@@ -1,8 +1,8 @@
 class Reika < Formula
   desc "Coding agent CLI for local and hosted models"
   homepage "https://reikacode.com"
-  url "https://registry.npmjs.org/@alexwkleung/reika/-/reika-0.19.0.tgz"
-  sha256 "34f43cefc09e35685918ec49e4cd462af16a46454c89b66c91749fabda35b64b"
+  url "https://registry.npmjs.org/@alexwkleung/reika/-/reika-0.20.0.tgz"
+  sha256 "348a1eb4887e3a813f382da8de7d061b1690aa002448c5d008bfd544b250b486"
   license "Apache-2.0"
 
   depends_on "node"
